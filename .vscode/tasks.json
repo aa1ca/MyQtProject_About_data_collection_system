@@ -1,0 +1,61 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "qmake",
+            "command": "qmake",
+            "args": ["../project.pro", "-spec", "win32-g++", "CONFIG+=debug"],
+            "options": {
+                "cwd": "${workspaceFolder}/build",
+                "env": {
+                    "PATH": "D:\\Qt\\6.5.3\\mingw_64\\bin;D:\\Qt\\Tools\\mingw1120_64\\bin;${env:PATH}"
+                }
+            },
+            "problemMatcher": []
+        },
+        {
+            "type": "shell",
+            "label": "make",
+            "command": "mingw32-make",
+            "args": ["-j8"],
+            "options": {
+                "cwd": "${workspaceFolder}/build",
+                "env": {
+                    "PATH": "D:\\Qt\\6.5.3\\mingw_64\\bin;D:\\Qt\\Tools\\mingw1120_64\\bin;${env:PATH}"
+                }
+            },
+            "problemMatcher": ["$gcc"],
+            "dependsOn": ["qmake"]
+        },
+        {
+            "type": "shell",
+            "label": "designer（打开界面设计器）",
+            "command": "D:\\Qt\\6.5.3\\mingw_64\\bin\\designer.exe",
+            "args": ["${workspaceFolder}\\mainwindow.ui"],
+            "problemMatcher": []
+        },
+        {
+            "type": "shell",
+            "label": "build",
+            "dependsOn": ["make"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "type": "shell",
+            "label": "clean",
+            "command": "mingw32-make",
+            "args": ["clean"],
+            "options": {
+                "cwd": "${workspaceFolder}/build",
+                "env": {
+                    "PATH": "D:\\Qt\\6.5.3\\mingw_64\\bin;D:\\Qt\\Tools\\mingw1120_64\\bin;${env:PATH}"
+                }
+            },
+            "problemMatcher": []
+        }
+    ]
+}

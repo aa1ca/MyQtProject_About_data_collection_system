@@ -1,0 +1,14 @@
+debug/database.o
+debug/device1.o
+debug/device2.o
+debug/device3.o
+debug/logindialog.o
+debug/main.o
+debug/mainwindow.o
+debug/qrc_res.o
+debug/moc_database.o
+debug/moc_device1.o
+debug/moc_device2.o
+debug/moc_device3.o
+debug/moc_logindialog.o
+debug/moc_mainwindow.o

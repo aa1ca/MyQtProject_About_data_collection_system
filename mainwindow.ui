@@ -1,0 +1,1141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1360</width>
+    <height>860</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout_2">
+    <item row="0" column="0">
+     <layout class="QGridLayout" name="gridLayout">
+      <item row="0" column="0">
+       <layout class="QHBoxLayout" name="horizontalLayout">
+        <item>
+         <widget class="QPushButton" name="pushButton_14">
+          <property name="text">
+           <string>系统设置</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="device1connect">
+          <property name="text">
+           <string>一键启动</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="sever1close">
+          <property name="text">
+           <string>断开连接</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_6">
+          <property name="text">
+           <string>图像显示</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton">
+          <property name="text">
+           <string>数据库查询</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="pushButton_2">
+          <property name="text">
+           <string>故障监测</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item row="1" column="0">
+       <widget class="QStackedWidget" name="stackedWidget">
+        <property name="currentIndex">
+         <number>3</number>
+        </property>
+        <widget class="QWidget" name="page"/>
+        <widget class="QWidget" name="page_2">
+         <layout class="QVBoxLayout" name="queryPageLayout" stretch="0,0,1,0">
+          <property name="leftMargin">
+           <number>14</number>
+          </property>
+          <property name="topMargin">
+           <number>10</number>
+          </property>
+          <property name="rightMargin">
+           <number>14</number>
+          </property>
+          <property name="bottomMargin">
+           <number>12</number>
+          </property>
+          <property name="spacing">
+           <number>10</number>
+          </property>
+          <item>
+           <layout class="QHBoxLayout" name="queryHeaderLayout">
+            <item>
+             <widget class="QLabel" name="queryTitleLabel">
+              <property name="text">
+               <string>历史数据查询</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="queryHintLabel">
+              <property name="text">
+               <string>选中一行后点击「绘制曲线」，也可直接双击该行查看曲线</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QFrame" name="queryFilterCard">
+            <property name="frameShape">
+             <enum>QFrame::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Raised</enum>
+            </property>
+            <layout class="QHBoxLayout" name="queryFilterLayout">
+             <property name="leftMargin">
+              <number>16</number>
+             </property>
+             <property name="topMargin">
+              <number>10</number>
+             </property>
+             <property name="rightMargin">
+              <number>16</number>
+             </property>
+             <property name="bottomMargin">
+              <number>10</number>
+             </property>
+             <property name="spacing">
+              <number>10</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="label">
+               <property name="text">
+                <string>起始时间</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QDateTimeEdit" name="dateTimeEdit">
+               <property name="minimumSize">
+                <size>
+                 <width>210</width>
+                 <height>32</height>
+                </size>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+               <property name="dateTime">
+                <datetime>
+                 <hour>0</hour>
+                 <minute>0</minute>
+                 <second>0</second>
+                 <year>2026</year>
+                 <month>1</month>
+                 <day>1</day>
+                </datetime>
+               </property>
+               <property name="displayFormat">
+                <string>yyyy-MM-dd HH:mm:ss.zzz</string>
+               </property>
+               <property name="calendarPopup">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="filterMidSpacer">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeType">
+                <enum>QSizePolicy::Fixed</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>18</width>
+                 <height>10</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_2">
+               <property name="text">
+                <string>结束时间</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QDateTimeEdit" name="dateTimeEdit_2">
+               <property name="minimumSize">
+                <size>
+                 <width>210</width>
+                 <height>32</height>
+                </size>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+               <property name="dateTime">
+                <datetime>
+                 <hour>0</hour>
+                 <minute>0</minute>
+                 <second>0</second>
+                 <year>2026</year>
+                 <month>4</month>
+                 <day>9</day>
+                </datetime>
+               </property>
+               <property name="displayFormat">
+                <string>yyyy-MM-dd HH:mm:ss.zzz</string>
+               </property>
+               <property name="calendarPopup">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="filterEndSpacer">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>10</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QPushButton" name="pushsearch">
+               <property name="minimumSize">
+                <size>
+                 <width>110</width>
+                 <height>34</height>
+                </size>
+               </property>
+               <property name="cursor">
+                <cursorShape>PointingHandCursor</cursorShape>
+               </property>
+               <property name="text">
+                <string>查询</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QTableWidget" name="tableWidget"/>
+          </item>
+          <item>
+           <layout class="QHBoxLayout" name="queryPagerLayout">
+            <property name="spacing">
+             <number>8</number>
+            </property>
+            <item>
+             <widget class="QLabel" name="label_3">
+              <property name="text">
+               <string>请选择时间范围后点击「查询」</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="pagerSpacer">
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>40</width>
+                <height>10</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+            <item>
+             <widget class="QPushButton" name="push_left">
+              <property name="minimumSize">
+               <size>
+                <width>0</width>
+                <height>30</height>
+               </size>
+              </property>
+              <property name="cursor">
+               <cursorShape>PointingHandCursor</cursorShape>
+              </property>
+              <property name="text">
+               <string>上一页</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="push_right">
+              <property name="minimumSize">
+               <size>
+                <width>0</width>
+                <height>30</height>
+               </size>
+              </property>
+              <property name="cursor">
+               <cursorShape>PointingHandCursor</cursorShape>
+              </property>
+              <property name="text">
+               <string>下一页</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QSpinBox" name="spinBox">
+              <property name="minimumSize">
+               <size>
+                <width>80</width>
+                <height>30</height>
+               </size>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="buttonSymbols">
+               <enum>QAbstractSpinBox::NoButtons</enum>
+              </property>
+              <property name="maximum">
+               <number>999999999</number>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pushButton_jump">
+              <property name="minimumSize">
+               <size>
+                <width>0</width>
+                <height>30</height>
+               </size>
+              </property>
+              <property name="cursor">
+               <cursorShape>PointingHandCursor</cursorShape>
+              </property>
+              <property name="text">
+               <string>跳转</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pushspeed">
+              <property name="minimumSize">
+               <size>
+                <width>110</width>
+                <height>30</height>
+               </size>
+              </property>
+              <property name="cursor">
+               <cursorShape>PointingHandCursor</cursorShape>
+              </property>
+              <property name="text">
+               <string>绘制曲线</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="page_3">
+         <layout class="QGridLayout" name="gridLayout_5"/>
+        </widget>
+        <widget class="QWidget" name="page_4">
+         <layout class="QGridLayout" name="gridLayout_11">
+          <property name="leftMargin">
+           <number>12</number>
+          </property>
+          <property name="topMargin">
+           <number>12</number>
+          </property>
+          <property name="rightMargin">
+           <number>12</number>
+          </property>
+          <property name="bottomMargin">
+           <number>12</number>
+          </property>
+          <property name="verticalSpacing">
+           <number>10</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="QLabel" name="settingsHeaderLabel">
+            <property name="styleSheet">
+             <string notr="true">color:#52514e;font-size:13px;</string>
+            </property>
+            <property name="text">
+             <string>采集连接配置 —— 开发板1~3配置监听地址后点击“启动监听”；PLC 配置 PLC 地址（Modbus TCP，端口通常 502）后点击“启动连接”，读取碟簧位移/油压/螺母温度；开发板5 预留</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QGroupBox" name="groupBox_2">
+            <property name="styleSheet">
+             <string notr="true">QGroupBox{background:#f7f8fa;border:1px solid #e3e6eb;border-left:4px solid #2a78d6;border-radius:8px;margin-top:14px;padding:2px 10px 8px 10px;font-weight:600;}
+QGroupBox::title{subcontrol-origin:margin;left:14px;padding:0 4px;color:#1f2329;}</string>
+            </property>
+            <property name="title">
+             <string>开发板1</string>
+            </property>
+            <layout class="QGridLayout" name="gridLayout_6">
+             <property name="horizontalSpacing">
+              <number>8</number>
+             </property>
+             <item row="0" column="0">
+              <widget class="QLabel" name="stateLabel_1">
+               <property name="minimumSize">
+                <size>
+                 <width>18</width>
+                 <height>18</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>18</width>
+                 <height>18</height>
+                </size>
+               </property>
+               <property name="toolTip">
+                <string>连接状态</string>
+               </property>
+               <property name="pixmap">
+                <pixmap resource="res.qrc">:/icons/biduicuowutishi.png</pixmap>
+               </property>
+               <property name="scaledContents">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="1">
+              <widget class="QLabel" name="label_4">
+               <property name="text">
+                <string>IP地址：</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="2">
+              <widget class="QLineEdit" name="ipLineEdit_1">
+               <property name="minimumSize">
+                <size>
+                 <width>160</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLineEdit{border:1px solid #d7dbe2;border-radius:6px;padding:3px 8px;background:#ffffff;}
+QLineEdit:focus{border:1px solid #2a78d6;}
+QLineEdit:disabled{background:#f0f1f3;color:#a0a6b0;}</string>
+               </property>
+               <property name="text">
+                <string>127.0.0.1</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="3">
+              <widget class="QLabel" name="label_port_1">
+               <property name="text">
+                <string>端口：</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="4">
+              <widget class="QLineEdit" name="lineEdit">
+               <property name="minimumSize">
+                <size>
+                 <width>70</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLineEdit{border:1px solid #d7dbe2;border-radius:6px;padding:3px 8px;background:#ffffff;}
+QLineEdit:focus{border:1px solid #2a78d6;}
+QLineEdit:disabled{background:#f0f1f3;color:#a0a6b0;}</string>
+               </property>
+               <property name="text">
+                <string>8081</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="5">
+              <widget class="QPushButton" name="pushButton_3">
+               <property name="styleSheet">
+                <string notr="true">QPushButton{background:#2a78d6;color:white;border:none;border-radius:6px;padding:5px 14px;font-weight:600;}
+QPushButton:hover{background:#256cc4;}
+QPushButton:disabled{background:#b9c6da;color:#eef1f5;}</string>
+               </property>
+               <property name="text">
+                <string>启动监听</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="6">
+              <widget class="QPushButton" name="pushButton_7">
+               <property name="enabled">
+                <bool>false</bool>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton{background:#ffffff;color:#3a404a;border:1px solid #d7dbe2;border-radius:6px;padding:5px 14px;}
+QPushButton:hover{border-color:#eb6834;color:#c4521f;}
+QPushButton:disabled{color:#b0b6c0;background:#f0f1f3;}</string>
+               </property>
+               <property name="text">
+                <string>关闭监听</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="7">
+              <spacer name="horizontalSpacer_3">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QGroupBox" name="groupBox_3">
+            <property name="styleSheet">
+             <string notr="true">QGroupBox{background:#f7f8fa;border:1px solid #e3e6eb;border-left:4px solid #eb6834;border-radius:8px;margin-top:14px;padding:2px 10px 8px 10px;font-weight:600;}
+QGroupBox::title{subcontrol-origin:margin;left:14px;padding:0 4px;color:#1f2329;}</string>
+            </property>
+            <property name="title">
+             <string>开发板2</string>
+            </property>
+            <layout class="QGridLayout" name="gridLayout_7">
+             <property name="horizontalSpacing">
+              <number>8</number>
+             </property>
+             <item row="0" column="0">
+              <widget class="QLabel" name="stateLabel_2">
+               <property name="minimumSize">
+                <size>
+                 <width>18</width>
+                 <height>18</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>18</width>
+                 <height>18</height>
+                </size>
+               </property>
+               <property name="toolTip">
+                <string>连接状态</string>
+               </property>
+               <property name="pixmap">
+                <pixmap resource="res.qrc">:/icons/biduicuowutishi.png</pixmap>
+               </property>
+               <property name="scaledContents">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="1">
+              <widget class="QLabel" name="label_5">
+               <property name="text">
+                <string>IP地址：</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="2">
+              <widget class="QLineEdit" name="ipLineEdit_2">
+               <property name="minimumSize">
+                <size>
+                 <width>160</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLineEdit{border:1px solid #d7dbe2;border-radius:6px;padding:3px 8px;background:#ffffff;}
+QLineEdit:focus{border:1px solid #eb6834;}
+QLineEdit:disabled{background:#f0f1f3;color:#a0a6b0;}</string>
+               </property>
+               <property name="text">
+                <string>127.0.0.1</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="3">
+              <widget class="QLabel" name="label_port_2">
+               <property name="text">
+                <string>端口：</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="4">
+              <widget class="QLineEdit" name="lineEdit_2">
+               <property name="minimumSize">
+                <size>
+                 <width>70</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLineEdit{border:1px solid #d7dbe2;border-radius:6px;padding:3px 8px;background:#ffffff;}
+QLineEdit:focus{border:1px solid #eb6834;}
+QLineEdit:disabled{background:#f0f1f3;color:#a0a6b0;}</string>
+               </property>
+               <property name="text">
+                <string>8083</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="5">
+              <widget class="QPushButton" name="pushButton_4">
+               <property name="styleSheet">
+                <string notr="true">QPushButton{background:#eb6834;color:white;border:none;border-radius:6px;padding:5px 14px;font-weight:600;}
+QPushButton:hover{background:#d95926;}
+QPushButton:disabled{background:#d9c1b3;color:#f3ece9;}</string>
+               </property>
+               <property name="text">
+                <string>启动监听</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="6">
+              <widget class="QPushButton" name="pushButton_8">
+               <property name="enabled">
+                <bool>false</bool>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton{background:#ffffff;color:#3a404a;border:1px solid #d7dbe2;border-radius:6px;padding:5px 14px;}
+QPushButton:hover{border-color:#eb6834;color:#c4521f;}
+QPushButton:disabled{color:#b0b6c0;background:#f0f1f3;}</string>
+               </property>
+               <property name="text">
+                <string>关闭监听</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="7">
+              <spacer name="horizontalSpacer_2">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QGroupBox" name="groupBox_4">
+            <property name="styleSheet">
+             <string notr="true">QGroupBox{background:#f7f8fa;border:1px solid #e3e6eb;border-left:4px solid #1baf7a;border-radius:8px;margin-top:14px;padding:2px 10px 8px 10px;font-weight:600;}
+QGroupBox::title{subcontrol-origin:margin;left:14px;padding:0 4px;color:#1f2329;}</string>
+            </property>
+            <property name="title">
+             <string>开发板3</string>
+            </property>
+            <layout class="QGridLayout" name="gridLayout_8">
+             <property name="horizontalSpacing">
+              <number>8</number>
+             </property>
+             <item row="0" column="0">
+              <widget class="QLabel" name="stateLabel_3">
+               <property name="minimumSize">
+                <size>
+                 <width>18</width>
+                 <height>18</height>
+                </size>
+               </property>
+               <property name="maximumSize">
+                <size>
+                 <width>18</width>
+                 <height>18</height>
+                </size>
+               </property>
+               <property name="toolTip">
+                <string>连接状态</string>
+               </property>
+               <property name="pixmap">
+                <pixmap resource="res.qrc">:/icons/biduicuowutishi.png</pixmap>
+               </property>
+               <property name="scaledContents">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="1">
+              <widget class="QLabel" name="label_6">
+               <property name="text">
+                <string>IP地址：</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="2">
+              <widget class="QLineEdit" name="ipLineEdit_3">
+               <property name="minimumSize">
+                <size>
+                 <width>160</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLineEdit{border:1px solid #d7dbe2;border-radius:6px;padding:3px 8px;background:#ffffff;}
+QLineEdit:focus{border:1px solid #1baf7a;}
+QLineEdit:disabled{background:#f0f1f3;color:#a0a6b0;}</string>
+               </property>
+               <property name="text">
+                <string>127.0.0.1</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="3">
+              <widget class="QLabel" name="label_port_3">
+               <property name="text">
+                <string>端口：</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="4">
+              <widget class="QLineEdit" name="lineEdit_3">
+               <property name="minimumSize">
+                <size>
+                 <width>70</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLineEdit{border:1px solid #d7dbe2;border-radius:6px;padding:3px 8px;background:#ffffff;}
+QLineEdit:focus{border:1px solid #1baf7a;}
+QLineEdit:disabled{background:#f0f1f3;color:#a0a6b0;}</string>
+               </property>
+               <property name="text">
+                <string>8082</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="5">
+              <widget class="QPushButton" name="pushButton_5">
+               <property name="styleSheet">
+                <string notr="true">QPushButton{background:#1baf7a;color:white;border:none;border-radius:6px;padding:5px 14px;font-weight:600;}
+QPushButton:hover{background:#199e70;}
+QPushButton:disabled{background:#b3d5c6;color:#f0f8f4;}</string>
+               </property>
+               <property name="text">
+                <string>启动监听</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="6">
+              <widget class="QPushButton" name="pushButton_9">
+               <property name="enabled">
+                <bool>false</bool>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton{background:#ffffff;color:#3a404a;border:1px solid #d7dbe2;border-radius:6px;padding:5px 14px;}
+QPushButton:hover{border-color:#eb6834;color:#c4521f;}
+QPushButton:disabled{color:#b0b6c0;background:#f0f1f3;}</string>
+               </property>
+               <property name="text">
+                <string>关闭监听</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="7">
+              <spacer name="horizontalSpacer_4">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QGroupBox" name="groupBox_5">
+            <property name="styleSheet">
+             <string notr="true">QGroupBox{background:#f7f8fa;border:1px solid #e3e6eb;border-left:4px solid #1baf7a;border-radius:8px;margin-top:14px;padding:2px 10px 8px 10px;font-weight:600;}
+QGroupBox::title{subcontrol-origin:margin;left:14px;padding:0 4px;color:#1f2329;}</string>
+            </property>
+            <property name="title">
+             <string>PLC（Modbus TCP）—— 碟簧位移 / 油压</string>
+            </property>
+            <layout class="QGridLayout" name="gridLayout_9">
+             <property name="horizontalSpacing">
+              <number>8</number>
+             </property>
+             <item row="0" column="0">
+              <spacer name="dotPad_4">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeType">
+                <enum>QSizePolicy::Fixed</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>18</width>
+                 <height>18</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item row="0" column="1">
+              <widget class="QLabel" name="label_7">
+               <property name="text">
+                <string>IP地址：</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="2">
+              <widget class="QLineEdit" name="ipLineEdit_4">
+               <property name="minimumSize">
+                <size>
+                 <width>160</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLineEdit{border:1px solid #d7dbe2;border-radius:6px;padding:3px 8px;background:#ffffff;}
+QLineEdit:focus{border:1px solid #1baf7a;}</string>
+               </property>
+               <property name="text">
+                <string>127.0.0.1</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="3">
+              <widget class="QLabel" name="label_port_4">
+               <property name="text">
+                <string>端口：</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="4">
+              <widget class="QLineEdit" name="lineEdit_4">
+               <property name="minimumSize">
+                <size>
+                 <width>70</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLineEdit{border:1px solid #d7dbe2;border-radius:6px;padding:3px 8px;background:#ffffff;}
+QLineEdit:focus{border:1px solid #1baf7a;}</string>
+               </property>
+               <property name="text">
+                <string>502</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="5">
+              <widget class="QPushButton" name="pushButton_10">
+               <property name="styleSheet">
+                <string notr="true">QPushButton{background:#1baf7a;color:white;border:none;border-radius:6px;padding:5px 14px;font-weight:600;}
+QPushButton:hover{background:#17986b;}
+QPushButton:disabled{background:#b9d9cb;color:#eef7f3;}</string>
+               </property>
+               <property name="text">
+                <string>启动连接</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="6">
+              <widget class="QPushButton" name="pushButton_11">
+               <property name="enabled">
+                <bool>false</bool>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton{background:#ffffff;color:#3a404a;border:1px solid #d7dbe2;border-radius:6px;padding:5px 14px;}
+QPushButton:hover{border-color:#1baf7a;color:#17986b;}
+QPushButton:disabled{color:#b0b6c0;background:#f0f1f3;}</string>
+               </property>
+               <property name="text">
+                <string>断开连接</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="7">
+              <spacer name="horizontalSpacer_5">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QGroupBox" name="groupBox_6">
+            <property name="styleSheet">
+             <string notr="true">QGroupBox{background:#f7f8fa;border:1px solid #e3e6eb;border-left:4px solid #b6bcc6;border-radius:8px;margin-top:14px;padding:2px 10px 8px 10px;font-weight:600;}
+QGroupBox::title{subcontrol-origin:margin;left:14px;padding:0 4px;color:#8a919c;}</string>
+            </property>
+            <property name="title">
+             <string>开发板5（预留）</string>
+            </property>
+            <layout class="QGridLayout" name="gridLayout_10">
+             <property name="horizontalSpacing">
+              <number>8</number>
+             </property>
+             <item row="0" column="0">
+              <spacer name="dotPad_5">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeType">
+                <enum>QSizePolicy::Fixed</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>18</width>
+                 <height>18</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item row="0" column="1">
+              <widget class="QLabel" name="label_8">
+               <property name="text">
+                <string>IP地址：</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="2">
+              <widget class="QLineEdit" name="ipLineEdit_5">
+               <property name="enabled">
+                <bool>false</bool>
+               </property>
+               <property name="minimumSize">
+                <size>
+                 <width>160</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLineEdit{border:1px solid #d7dbe2;border-radius:6px;padding:3px 8px;background:#ffffff;}
+QLineEdit:disabled{background:#f0f1f3;color:#a0a6b0;}</string>
+               </property>
+               <property name="text">
+                <string>192.168.1.182</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="3">
+              <widget class="QLabel" name="label_port_5">
+               <property name="text">
+                <string>端口：</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="4">
+              <widget class="QLineEdit" name="lineEdit_5">
+               <property name="enabled">
+                <bool>false</bool>
+               </property>
+               <property name="minimumSize">
+                <size>
+                 <width>70</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QLineEdit{border:1px solid #d7dbe2;border-radius:6px;padding:3px 8px;background:#ffffff;}
+QLineEdit:disabled{background:#f0f1f3;color:#a0a6b0;}</string>
+               </property>
+               <property name="text">
+                <string>8085</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="5">
+              <widget class="QPushButton" name="pushButton_12">
+               <property name="enabled">
+                <bool>false</bool>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton{background:#2a78d6;color:white;border:none;border-radius:6px;padding:5px 14px;font-weight:600;}
+QPushButton:disabled{background:#b9c6da;color:#eef1f5;}</string>
+               </property>
+               <property name="text">
+                <string>启动监听</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="6">
+              <widget class="QPushButton" name="pushButton_13">
+               <property name="enabled">
+                <bool>false</bool>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton{background:#ffffff;color:#3a404a;border:1px solid #d7dbe2;border-radius:6px;padding:5px 14px;}
+QPushButton:disabled{color:#b0b6c0;background:#f0f1f3;}</string>
+               </property>
+               <property name="text">
+                <string>关闭监听</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="7">
+              <spacer name="horizontalSpacer_6">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item row="6" column="0">
+           <widget class="QGroupBox" name="groupBox_alarm">
+            <property name="styleSheet">
+             <string notr="true">QGroupBox{background:#f7f8fa;border:1px solid #e3e6eb;border-left:4px solid #e74c3c;border-radius:8px;margin-top:14px;padding:2px 10px 8px 10px;font-weight:600;}
+QGroupBox::title{subcontrol-origin:margin;left:14px;padding:0 4px;color:#1f2329;}</string>
+            </property>
+            <property name="title">
+             <string>报警阈值设置</string>
+            </property>
+            <layout class="QGridLayout" name="gridLayout_alarm">
+             <property name="horizontalSpacing">
+              <number>8</number>
+             </property>
+             <property name="verticalSpacing">
+              <number>6</number>
+             </property>
+             <item row="0" column="0">
+              <widget class="QLabel" name="alarmHintLabel">
+               <property name="styleSheet">
+                <string notr="true">color:#8a919c;font-size:12px;</string>
+               </property>
+               <property name="text">
+                <string>通道数值超限触发报警并记录数据库；上限/下限留空表示不检查该方向，填 0 或负数同样生效；“打击力偏载率”为同批打击力峰值最大相对偏差（%）；修改后点击“保存阈值”生效</string>
+               </property>
+              </widget>
+             </item>
+             <item row="1" column="0">
+              <widget class="QTableWidget" name="alarmThresholdTable">
+               <property name="maximumSize">
+                <size>
+                 <width>16777215</width>
+                 <height>220</height>
+                </size>
+               </property>
+               <property name="verticalScrollBarPolicy">
+                <enum>Qt::ScrollBarAsNeeded</enum>
+               </property>
+              </widget>
+             </item>
+             <item row="2" column="0">
+              <layout class="QHBoxLayout" name="alarmBtnRow">
+               <item>
+                <spacer name="alarmBtnSpacer">
+                 <property name="orientation">
+                  <enum>Qt::Horizontal</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>40</width>
+                   <height>10</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QPushButton" name="pushAlarmSave">
+                 <property name="minimumSize">
+                  <size>
+                   <width>110</width>
+                   <height>30</height>
+                  </size>
+                 </property>
+                 <property name="cursor">
+                  <cursorShape>PointingHandCursor</cursorShape>
+                 </property>
+                 <property name="text">
+                  <string>保存阈值</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="loginPage">
+         <layout class="QVBoxLayout" name="loginPageLayout"/>
+        </widget>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1360</width>
+     <height>25</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources>
+  <include location="res.qrc"/>
+ </resources>
+ <connections/>
+</ui>

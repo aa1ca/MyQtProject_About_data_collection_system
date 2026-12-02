@@ -1,0 +1,16 @@
+; 数据库连接配置模板
+; 使用方法：复制本文件为同目录下的 config.ini，填入真实值。
+; config.ini 含口令，只留在现场机器上，不随源码/送测材料分发。
+
+[database]
+; backend: dm = 达梦 DM8（默认）；sqlserver = 旧 SQL Server（历史数据回放）
+backend=dm
+; 数据库地址（本机部署填 localhost）
+server=localhost
+; 达梦默认端口 5236；SQL Server 一般为 1433
+port=5236
+; 仅 SQL Server 使用（达梦不需要）
+dbname=datatest
+; 数据库账号（达梦用应用专用账号，不用 SYSDBA）
+user=DATATEST
+password=请填写口令

@@ -1,0 +1,27 @@
+[CONN] plcConnected (first valid response)
+[SELF] strike start "11:14:23.936"
+[DATA] "11:14:25.138" spring0= 7 speed0= 6.3 total= 20
+[DATA] "11:14:26.412" spring0= 3.7 speed0= 7 total= 40
+[DATA] "11:14:27.655" spring0= 1 speed0= 6.3 total= 60
+[DATA] "11:14:28.915" spring0= 4.3 speed0= 4.5 total= 80
+[DATA] "11:14:30.176" spring0= 7 speed0= 2.5 total= 100
+[DATA] "11:14:31.429" spring0= 3.4 speed0= 1.1 total= 120
+[DB-SPRING] "11:14:23.936" points= 128
+[DB-SPEEDDIS] "11:14:23.936" points= 128
+[DB-TEMP] "11:14:23.936" points= 128
+[DATA] "11:14:32.675" spring0= 1 speed0= 1.4 total= 140
+[DATA] "11:14:33.924" spring0= 3.2 speed0= 5.2 total= 160
+[DB-SPRING] "11:14:31.986" points= 38
+[DB-SPEEDDIS] "11:14:31.986" points= 38
+[DB-TEMP] "11:14:31.986" points= 38
+[CMD] boards connected -> self mode OFF
+[CMD] boards disconnected -> self mode ON
+[SELF] strike start "11:14:41.911"
+[DATA] "11:14:42.725" spring0= 1.3 speed0= 1 total= 180
+[DATA] "11:14:43.981" spring0= 5.5 speed0= 1.9 total= 200
+[DATA] "11:14:45.219" spring0= 6.7 speed0= 4.3 total= 220
+[DATA] "11:14:46.465" spring0= 2.8 speed0= 6.4 total= 240
+[DB-SPRING] "11:14:41.911" points= 88
+[DB-SPEEDDIS] "11:14:41.911" points= 88
+[DB-TEMP] "11:14:41.911" points= 88
+[CMD] quit

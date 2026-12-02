@@ -1,0 +1,8 @@
+[CONN] plcConnected (first valid response)
+[SELF] strike start "11:08:59.722"
+[DB-SPRING] "11:08:59.722" points= 15
+[DB-SPEEDDIS] "11:08:59.722" points= 15
+[DB-TEMP] "11:08:59.722" points= 15
+[CMD] boards connected -> self mode OFF
+[CMD] boards disconnected -> self mode ON
+[CMD] quit

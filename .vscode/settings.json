@@ -1,0 +1,6 @@
+{
+    "qttools.extraSearchDirectories": [
+        "D:\\Qt\\6.5.3\\mingw_64\\bin"
+    ],
+    "qt-core.qtInstallationRoot": "D:\\Qt"
+}

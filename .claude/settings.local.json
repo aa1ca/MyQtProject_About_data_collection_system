@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(MSYS_NO_PATHCONV=1 /d/vmware/vmrun.exe -T ws -gu lhf -gp \"20020501Lhf\" runScriptInGuest \"F:\\\\qlxt\\\\其他 Linux 4.x 内核 64 位.vmx\" /bin/bash 'export DISPLAY=:0; export HOME=/home/lhf; xdotool mousemove 1200 428; sleep 0.3; xdotool click 1; echo INPUTTYPECLICK')",
+      "Bash(MSYS_NO_PATHCONV=1 /d/vmware/vmrun.exe -T ws -gu lhf -gp \"20020501Lhf\" captureScreen \"F:\\\\qlxt\\\\其他 Linux 4.x 内核 64 位.vmx\" \"C:\\\\Users\\\\19194\\\\AppData\\\\Local\\\\Temp\\\\vm_screen.png\")",
+      "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\19194\\\\AppData\\\\Local\\\\Temp\\\\ocr.ps1\" \"C:\\\\Users\\\\19194\\\\AppData\\\\Local\\\\Temp\\\\vm_screen.png\")",
+      "Bash(awk -F\"|\" '$1 > 950 && $2 > 380 && $2 < 500')"
+    ]
+  }
+}

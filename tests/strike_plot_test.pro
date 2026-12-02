@@ -1,0 +1,9 @@
+QT += core network
+QT -= gui
+CONFIG += console c++17
+CONFIG -= app_bundle
+TEMPLATE = app
+TARGET = strike_plot_test
+INCLUDEPATH += ..
+SOURCES += strike_plot_test.cpp ../boardworker.cpp ../device1.cpp ../device2.cpp ../device3.cpp
+HEADERS += ../boardworker.h ../device1.h ../device2.h ../device3.h
